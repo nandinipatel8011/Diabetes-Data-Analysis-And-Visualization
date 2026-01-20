@@ -44,13 +44,13 @@ reports/ → Documentation and presentation
 
 ---
 
-## 🚀 Outcomes
+## Outcomes
 - Identified significant correlations between glucose levels, BMI, and diabetes outcomes
 - Created intuitive dashboards for better medical data interpretation
 - Demonstrated end-to-end data analysis workflow
 
 ---
 
-## 📬 Author
+## Author
 Nandini
 
